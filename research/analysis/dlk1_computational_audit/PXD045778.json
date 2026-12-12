@@ -1,0 +1,321 @@
+[{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "bd57b292d7713e16d59fb3c422db2476de44dff5aaa346a110510b9f26a0c9a7",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000409",
+    "name" : "Peak list file URI",
+    "value" : "PEAK"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mzML"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mzML"
+  } ],
+  "fileSizeBytes" : 777996292,
+  "fileName" : "20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mzML",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 48
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "1b9b0c2d63fb231141bc1d69f74ae918dae83dcab2190873bcca4d7ada5ee0cb",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000410",
+    "name" : "Other type file URI",
+    "value" : "OTHER"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected_MSMSSpectrumInfo.txt"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected_MSMSSpectrumInfo.txt"
+  } ],
+  "fileSizeBytes" : 18582472,
+  "fileName" : "20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected_MSMSSpectrumInfo.txt",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 38
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "64c94e85ceb2e1f14d85bca2df7bd403c13231ccb9febd7a1168c58ad242863a",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000464",
+    "name" : "Fasta file URI",
+    "value" : "FASTA"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/20220524_Uniprot_MusMusculus_Refset_AA.fasta"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/20220524_Uniprot_MusMusculus_Refset_AA.fasta"
+  } ],
+  "fileSizeBytes" : 29593608,
+  "fileName" : "20220524_Uniprot_MusMusculus_Refset_AA.fasta",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 37
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "0485130bb96bbaedb04357ed87a5d1976f6cf6ca6e506482195cd2bb77c63071",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.msf"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.msf"
+  } ],
+  "fileSizeBytes" : 1670053888,
+  "fileName" : "20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.msf",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 48
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "6b922ddaf041ad3d2e9440fb35794e33b680f47c6e0bbb93d41f00511a2b88e7",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:1002848",
+    "name" : "Result file URI",
+    "value" : "RESULT"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mzid.gz"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mzid.gz"
+  } ],
+  "fileSizeBytes" : 6327705,
+  "fileName" : "20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mzid.gz",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 45
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "a761707751d8e8a9e92ee1bd6edbfc0664085bdb176d68f32c5ddd3c0695ccd7",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/Phospho_Mix2.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/Phospho_Mix2.raw"
+  } ],
+  "fileSizeBytes" : 2229407053,
+  "fileName" : "Phospho_Mix2.raw",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "d784bfda5fef281a8e995ac1fb2663213f704fafeca71356e243c367c729b8a7",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/Mix2_3T3L1_F1.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/Mix2_3T3L1_F1.raw"
+  } ],
+  "fileSizeBytes" : 2605407917,
+  "fileName" : "Mix2_3T3L1_F1.raw",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 28
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "1950ff4da4918fc9a5e2b1b91ba93837e0682700879a7138381767098ee74be6",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000409",
+    "name" : "Peak list file URI",
+    "value" : "PEAK"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mgf"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mgf"
+  } ],
+  "fileSizeBytes" : 360745557,
+  "fileName" : "20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected.mgf",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 41
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "228fc42103d9200d3b96d31bfee06b3edcc74ec5f3ba38ebf6ce01919a083db1",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/Mix2_3T3L1_F2.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/Mix2_3T3L1_F2.raw"
+  } ],
+  "fileSizeBytes" : 2315153430,
+  "fileName" : "Mix2_3T3L1_F2.raw",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 31
+},{
+  "projectAccessions" : [ "PXD045778" ],
+  "accession" : "9344f6d00a61a2e19882a23d0cb4b44b232c7dc3bded143f118032cb0c053a42",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000410",
+    "name" : "Other type file URI",
+    "value" : "OTHER"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected_QuanSpectra.txt"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD045778/20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected_QuanSpectra.txt"
+  } ],
+  "fileSizeBytes" : 34734802,
+  "fileName" : "20230126_AA_differentiating_adipocytes_phosphoproteome_3T3L1_corrected_QuanSpectra.txt",
+  "compress" : false,
+  "submissionDate" : "2023-09-28T14:26:57.043+00:00",
+  "publicationDate" : "2024-06-13T13:43:42.119+00:00",
+  "updatedDate" : "2023-09-28T14:26:57.043+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 41
+}]

@@ -1,0 +1,6 @@
+panel	peptides	rank	A	C	D	lost_positions	complete_pairs	split_pair	shared_patch
+adipocyte	6	1	False	False	False	False	False	False	True
+atlas	10	2	True	False	False	False	False	False	True
+database	99	8	True	False	False	False	False	False	True
+full	123	10	True	True	True	True	True	True	True
+one extra	100	9	True	True	True	True	True	True	True

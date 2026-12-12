@@ -1,0 +1,10 @@
+donor	end_suffix	excised_nt	aa_length	S357_equivalent	reference_TM_retained	shared_peptides
+C	42	150	335	307	True	6
+C	45	153	334	306	True	6
+C	111	219	312	284	True	6
+C	117	225	310	282	True	6
+C	195	303	284	256	False	6
+D	42	210	315	287	True	6
+D	45	213	314	286	True	6
+D	111	279	292	264	True	6
+D	117	285	290	262	True	6

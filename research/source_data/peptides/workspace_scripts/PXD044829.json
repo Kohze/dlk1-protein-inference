@@ -1,0 +1,1217 @@
+[{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "7970f21570c4645314e67fddbd2bbc3eb1af5eadd644dcbd1baf98ae437219bc",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_NF2_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_NF2_MARK.raw"
+  } ],
+  "fileSizeBytes" : 504403343,
+  "fileName" : "220608_OK_NF2_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 36
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "b109670a29bd305e465ac0c32406b97826e25e209abfb51256acc96986c91c89",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K2_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K2_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 1158053380,
+  "fileName" : "23P038_230602_OK_MAP4K2_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 32
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "573c44b39593c7362d4231c97eb1a54912fb3d3308cdac28603fd6c5d5df500f",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_YAP1_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_YAP1_MARK.raw"
+  } ],
+  "fileSizeBytes" : 529761167,
+  "fileName" : "220608_OK_YAP1_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 34
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "c1806c25e41595b9b0002daaca4c91dac5a786ad973bf9c4499a07298486dd76",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K7_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K7_MARK.raw"
+  } ],
+  "fileSizeBytes" : 1153864974,
+  "fileName" : "23P038_230602_OK_MAP4K7_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "c09f13d2a586bab0738f7ff8af3731ce4a1d3fd4b67eada1183ead585aa2da3e",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000410",
+    "name" : "Other type file URI",
+    "value" : "OTHER"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_report.pdf"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_report.pdf"
+  } ],
+  "fileSizeBytes" : 2565017,
+  "fileName" : "23P038_report.pdf",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 45
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "00b8ad984747976bd31c53d2820f6a4f4d3a56979b825452704ac963db2a3418",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K4_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K4_MARK.raw"
+  } ],
+  "fileSizeBytes" : 1096979248,
+  "fileName" : "23P038_230602_OK_MAP4K4_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 41
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "8b0712a6b6f589acfd97209c12d422ad02663bb43396b5a878f39a1b2092bfab",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K5_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K5_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 1163447782,
+  "fileName" : "23P038_230602_OK_MAP4K5_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "577e22ce35c590d86b7420ee7903b90ce10d13932ac515895a1e0c14d074001b",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_proteins.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_proteins.xlsx"
+  } ],
+  "fileSizeBytes" : 15570,
+  "fileName" : "220608_OK_TAZ_proteins.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 52
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "51487ed23f061a2ecc1ad88869bc0f1f337bea0dbefa34fc14ce6f4a0c16eeaa",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K3_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K3_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 1042162726,
+  "fileName" : "23P038_230602_OK_MAP4K3_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "d49d075638995672a74f684048cc4d34ed615166e523aed598a52cf1d5cfe901",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K3_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K3_MARK.raw"
+  } ],
+  "fileSizeBytes" : 1269083688,
+  "fileName" : "23P038_230602_OK_MAP4K3_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "86c4d71422b659f3e9cf3415f4a3e7e0ac6bc6c06b6bcb7b7ce8f383c268f6b0",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K2_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K2_MARK.raw"
+  } ],
+  "fileSizeBytes" : 1197844880,
+  "fileName" : "23P038_230602_OK_MAP4K2_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 39
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "6f683efa85de6a63bf583f9a1a52e1dd6a99ead1fa7b7dfb7ace8160c15cba3c",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K1_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K1_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 1183750586,
+  "fileName" : "23P038_230602_OK_MAP4K1_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "cc4c7e612896ff59f7684e782c6d6df404654900dffdc22105c32034e154c33c",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_MST1_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_MST1_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 479653657,
+  "fileName" : "220608_OK_MST1_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 35
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "ac354db447f3964af8e1116faa0bf15baef15c7e8a05711fc1347cb4a9cf1e1f",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K4_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K4_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 1195825894,
+  "fileName" : "23P038_230602_OK_MAP4K4_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "3bd8b3d4ffdbfb2b124b74702b13b7ac36466bc23b1efbb27f1e27db09eb3e94",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_NF2_proteins.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_NF2_proteins.xlsx"
+  } ],
+  "fileSizeBytes" : 29558,
+  "fileName" : "220608_OK_NF2_proteins.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 48
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "5085af0ba7b4bd26e28643c1754f8021043dff8a534b9d1440ce72410e677396",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_peptides.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_peptides.xlsx"
+  } ],
+  "fileSizeBytes" : 187754,
+  "fileName" : "220608_OK_CDC25C_peptides.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 57
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "1b8e6260b4e29f8345abd0be6aa1a73272f96cd1a05c1b1e1bc70119695d3c4c",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_MST1_peptides.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_MST1_peptides.xlsx"
+  } ],
+  "fileSizeBytes" : 289979,
+  "fileName" : "220608_OK_MST1_peptides.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 52
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "8b0f76323bca4d47388470f6095740c261816899cf6eb39934db80bb98e48b4a",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_MARK.raw"
+  } ],
+  "fileSizeBytes" : 439703869,
+  "fileName" : "220608_OK_TAZ_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "23f30cc5e703de3b7cf15a129550d2b96df9481d683a0e3122ad594f226c293a",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_NF2_peptides.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_NF2_peptides.xlsx"
+  } ],
+  "fileSizeBytes" : 129115,
+  "fileName" : "220608_OK_NF2_peptides.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 57
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "5246a6bda9544037c1d0b83934d2ec9277713c76690095685e33bcda15e33be1",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 455821847,
+  "fileName" : "220608_OK_CDC25C_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 38
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "a347e4bdf94fff05e79c4ef59f02da322612af244dece0b76afa41a1c0291d19",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_YAP_proteins.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_YAP_proteins.xlsx"
+  } ],
+  "fileSizeBytes" : 14976,
+  "fileName" : "220608_OK_YAP_proteins.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 60
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "91dcb30b5aa7466a3fac25638717698069e711a4e1ba48e10427517ff09023e6",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_MST1_proteins.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_MST1_proteins.xlsx"
+  } ],
+  "fileSizeBytes" : 24272,
+  "fileName" : "220608_OK_MST1_proteins.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 57
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "bafd35ffd8d68ad131bf7055d30cb7a336566e295664917977cf09985a194f6a",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K5_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K5_MARK.raw"
+  } ],
+  "fileSizeBytes" : 1136748536,
+  "fileName" : "23P038_230602_OK_MAP4K5_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 35
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "8581c69900f2118d487b41ff0a642317e2189f94819e40a69ecaf9aaaececd9e",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_proteins.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_proteins.xlsx"
+  } ],
+  "fileSizeBytes" : 18737,
+  "fileName" : "220608_OK_CDC25C_proteins.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 54
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "7807a9cd8d6fe664c8689c5c8a8dbd0626619bef9a7d0b9f6dbf400be09b29e8",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_YAP1_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_YAP1_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 452801167,
+  "fileName" : "220608_OK_YAP1_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 36
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "4e6b669120c440a247e949f47f546ecb5ec05ea99456645130ab77db952144e8",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_peptides.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_peptides.xlsx"
+  } ],
+  "fileSizeBytes" : 90905,
+  "fileName" : "220608_OK_TAZ_peptides.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 58
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "6fb145cf5395a044cf965861989f232ce35daa7921357c37e65eac0005322e7d",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K6_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K6_MARK.raw"
+  } ],
+  "fileSizeBytes" : 1264186652,
+  "fileName" : "23P038_230602_OK_MAP4K6_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 36
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "dfda5173951dbf1d770d60f1f91f81e431059da653360b42daa8889df7c8b086",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_NF2_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_NF2_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 443314867,
+  "fileName" : "220608_OK_NF2_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 31
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "4f740486099b82a2948d79a91f58c9c18aca8cceadd430643968a17dabf17c7e",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230601_OK_LFQ_peptides.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230601_OK_LFQ_peptides.xlsx"
+  } ],
+  "fileSizeBytes" : 157633,
+  "fileName" : "23P038_230601_OK_LFQ_peptides.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 64
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "5e58089018ac8b7632c8efb4ba1fbfb0e92fe64bcd2b0e4040911b4bd657f1ef",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230601_OK_LFQ_proteins.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230601_OK_LFQ_proteins.xlsx"
+  } ],
+  "fileSizeBytes" : 35548,
+  "fileName" : "23P038_230601_OK_LFQ_proteins.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 66
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "be0e4c9e2d7e1a763d179549609269fbf3223929936027753c0b2750801a7df0",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_MST1_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_MST1_MARK.raw"
+  } ],
+  "fileSizeBytes" : 484012055,
+  "fileName" : "220608_OK_MST1_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 34
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "cf9ce413afe01c39df8533cab40e617692f73faf01cafc226859f0eb8bd5395c",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K6_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K6_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 1216862758,
+  "fileName" : "23P038_230602_OK_MAP4K6_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 35
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "43861f9aa01689d7f21d55a7318a418cebe7660f255caf9325eb0cbad4c6fc74",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_TAZ_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 438926379,
+  "fileName" : "220608_OK_TAZ_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 32
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "62245cceebac3c8c9c7a025c7ea7716f40516c4c81697b13fef5a2a39639985f",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K1_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K1_MARK.raw"
+  } ],
+  "fileSizeBytes" : 1129092612,
+  "fileName" : "23P038_230602_OK_MAP4K1_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 37
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "856d3b64d85138eedd3bfb7064e80268c0a927e7c4199e848d96e0bc7f594b69",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_MARK.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_CDC25C_MARK.raw"
+  } ],
+  "fileSizeBytes" : 484977571,
+  "fileName" : "220608_OK_CDC25C_MARK.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 43
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "6fca049cc1fcb9f337e659e4baab7ce32998064021c1c5a10906039ed0b81401",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000410",
+    "name" : "Other type file URI",
+    "value" : "OTHER"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/22P041.pdf"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/22P041.pdf"
+  } ],
+  "fileSizeBytes" : 901109,
+  "fileName" : "22P041.pdf",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 48
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "5b343b748c0ab1ed24d9b99d290c42a5733fcab523aabde05bbddd4eb9194f9a",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000408",
+    "name" : "Search engine output file URI",
+    "value" : "SEARCH"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/220608_OK_YAP_peptides.xlsx"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/220608_OK_YAP_peptides.xlsx"
+  } ],
+  "fileSizeBytes" : 234895,
+  "fileName" : "220608_OK_YAP_peptides.xlsx",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 51
+},{
+  "projectAccessions" : [ "PXD044829" ],
+  "accession" : "825f1752e3bab253b25a6b8e214a5e58e3dade1ff9196427edeb30d4f570a9d3",
+  "fileCategory" : {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000404",
+    "name" : "Associated raw file URI",
+    "value" : "RAW"
+  },
+  "checksum" : "",
+  "publicFileLocations" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000468",
+    "name" : "Aspera Protocol",
+    "value" : "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K7_negctrl.raw"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000469",
+    "name" : "FTP Protocol",
+    "value" : "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/07/PXD044829/23P038_230602_OK_MAP4K7_negctrl.raw"
+  } ],
+  "fileSizeBytes" : 1255813122,
+  "fileName" : "23P038_230602_OK_MAP4K7_negctrl.raw",
+  "compress" : false,
+  "submissionDate" : "2023-08-24T15:24:56.986+00:00",
+  "publicationDate" : "2024-07-25T16:31:44.174+00:00",
+  "updatedDate" : "2023-08-24T15:24:56.986+00:00",
+  "additionalAttributes" : [ ],
+  "totalDownloads" : 33
+}]
