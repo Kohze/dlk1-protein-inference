@@ -1,0 +1,52 @@
+
+{\small Gounder and Schmidt \hfill DLK1 peptide inference \quad Supplementary analysis 2}
+\section*{When does pooled peptide coverage resolve a sample?}
+Two experiments can detect exactly the same peptides equally often and recover different information about individual samples. We illustrate this with the ten mouse DLK1 products in Figure 3. Throughout this calculation we assume calibrated linear responses, all 99 reference rows measured in every sample and potentially different product abundances across samples. These are assumptions for a coverage calculation. The adipocyte measurements contained only six shared peptides.
+
+\subsection*{Four groups of six peptides}
+We reconstructed the 123-row incidence matrix from the archived digest using the length cutoff of seven residues and the same isoleucine--leucine equivalence as in the main analysis. The 99 reference rows agree entry by entry with the archived matrix. Its rank is eight. The identical C042, D042 and D045 columns leave two unresolved contrasts within that triple. Each omitted row occurs in just one product within the model set.
+\begin{center}\small
+\begin{tabular}{lrrl}\toprule
+Product & Rows & Lengths (residues) & Information added alone\\\midrule
+C042 & 6 & 33--45 & Separates C042 from the two D products\\
+D042 & 6 & 13--25 & Separates D042 from C042 and D045\\
+D045 & 6 & 12--24 & Separates D045 from C042 and D042\\
+C195 & 6 & 34--48 & No new direction in the reference matrix\\\bottomrule
+\end{tabular}
+\end{center}
+
+\includegraphics[width=\linewidth]{schedule.pdf}
+{\small\textbf{Figure S2. Equal detection counts, different sample resolution.} Each cell counts distinct additional peptides detected in that run. Each of the 24 omitted peptides appears once in each schedule. Both schedules add eight rows per run and both pooled matrices have rank ten. The schedules are constructed examples.}
+
+In schedule A the rank is nine in every run. Only run 1 identifies all three class totals. In schedule B every run contains rows from at least two of the three informative groups. Each run therefore identifies all ten product amounts. Stacking the rows assumes a common abundance vector. When that assumption is unavailable, the pooled rank overstates the resolution of every run in schedule A.
+\newpage
+{\small Gounder and Schmidt \hfill DLK1 peptide inference \quad Supplementary analysis 2}
+\section*{Exact coverage of the possible subsets}
+The reference matrix already fixes the sum of C042, D042 and D045. In the unresolved plane, a binary row is constant on these three coordinates or distinguishes one coordinate from the other two. Complementing the pattern reverses its sign on this plane. Rows distinguishing two different coordinates suffice to remove both ambiguities.
+
+The reported rank counts provide an independent algebraic check on the group sizes. Let $a,b,c$ count the rows that distinguish C042, D042 and D045, respectively, and let $z$ count rows constant on the three positions. Six single rows identify the three class totals. Of the 276 pairs, 15 leave rank eight and 108 restore rank ten. Hence
+\[
+ a=6,\qquad \binom z2=15,\qquad a+b+c+z=24,\qquad ab+ac+bc=108.
+\]
+These equalities imply $z=6$, $b+c=12$ and $bc=36$, giving $b=c=6$.
+
+\subsection*{Class totals and product amounts}
+Let $R_m=\binom m k/\binom{24}k$ for $0\leq k\leq24$, with $\binom m k=0$ when $k>m$. Full recovery fails when the subset lies within the six constant rows and at most one informative group. There are three such sets of size twelve, with all intersections equal to the six constant rows. Class recovery fails only for the two sets formed with D042 or D045, since a C042 row resolves the class totals. Inclusion--exclusion gives the fractions
+\[
+ F_{\rm classes}(k)=1-2R_{12}+R_6,\qquad
+ F_{\rm products}(k)=1-3R_{12}+2R_6.
+\]
+\begin{center}\small
+\begin{tabular}{rrrr}\toprule
+Additional rows & Subsets & Recover class totals & Recover all products\\\midrule
+1 & 24 & 6 & 0\\
+2 & 276 & 159 & 108\\
+3 & 2,024 & 1,604 & 1,404\\
+4 & 10,626 & 9,651 & 9,171\\
+5 & 42,504 & 40,926 & 40,140\\
+6 & 134,596 & 132,749 & 131,826\\\bottomrule
+\end{tabular}
+\end{center}
+Three twelve-row subsets fail full recovery. Every thirteen-row subset succeeds. These uniform subset fractions do not estimate experimental detection probabilities. Peptide length, cleavage and recovery may make some combinations much more likely than others.
+
+{\small\textbf{Reproduction.} The accompanying code verifies the schedules and enumerates all subsets through size three using the \href{https://github.com/Kohze/dlk1-protein-inference/tree/ebe8642b17b4b34f371503f6b206e82bb88a4aa7/research/source_data/peptides/source_data}{archived peptide tables}. This addition extends the \href{https://doi.org/10.5281/zenodo.25255506}{original preprint}. OpenAI Codex assisted with the mathematical analysis, implementation, figure and text.}
