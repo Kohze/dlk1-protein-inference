@@ -1,9 +1,25 @@
 # Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface?
 
-Robin Gounder and Samuel Schmidt
+Robin Gounder and Samuel Schmidt · [Zenodo](https://doi.org/10.5281/zenodo.25255506)
 
-The 18-page paper includes the sample-level coverage analysis on pages 17 and 18. Figure 2a gives explicit counts for the three ambiguous products. The supporting calculations use the same archived ten-product digest and reference matrix.
+## Typeset the paper
 
-Build article.tex twice with LuaLaTeX from this directory. The supplied figures are ready for compilation. Use Times New Roman for the original typography. References are included in references.tex. The article source was recovered from the preprint manuscript, with the final bibliography and data availability text reconstructed against the deposited paper. The 16-page correction.tex contains the Figure 2a clarification for Zenodo.
+Compile from this directory with LuaLaTeX and Times New Roman. TeX Gyre Termes is the fallback. The main text, figures, references and both supplementary analyses form one 18-page paper. The figures are supplied as vector PDFs.
 
-To reproduce the added analysis, run python verify.py, python figure.py and python resolution.py here with NumPy, pandas and matplotlib. The code reads the published data under ../source_data/peptides/source_data. The matrix calculation verifies each schedule and all subsets through three added rows. Larger subset counts follow the proof in Supplementary analysis 2. Uniform subset fractions describe the model design, not detection probabilities.
+    lualatex -no-shell-escape -halt-on-error article.tex
+    lualatex -no-shell-escape -halt-on-error article.tex
+    lualatex -no-shell-escape -halt-on-error article.tex
+
+## Check the coverage calculation
+
+The standard-library check reads the archived digest, filtered incidence matrix and saved results. It verifies the 99 reference rows against the 123 distinct model sequences, the six observed peptides, the two sample schedules, the length restriction and the minimum additions to the observed panel. Exact row reduction and the multiplicities of the four groups account for every subset size.
+
+    python -B check_coverage.py
+
+To regenerate the tables and Supplementary Figure S2, use Python 3 with pandas, NumPy and Matplotlib.
+
+    python -B verify.py
+    python -B check_coverage.py
+    python -B figure.py
+
+The two schedules are examples under a calibrated linear model. Uniform subset fractions describe a design calculation. They cannot be used to predict experimental detection rates. The full repository contains the original data and code for the other analyses.
